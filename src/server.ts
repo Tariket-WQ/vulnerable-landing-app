@@ -4,7 +4,7 @@ import fs from "fs";
 
 const app = express();
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 80;
 
 const logsDir = path.join(__dirname, "..", "logs");
 const accessLogPath = path.join(logsDir, "access.log");
